@@ -1,4 +1,4 @@
 module.exports = {
-  API_KEY: 'AIzaSyB5UlhwTcVBfI6dyAcPHRJmZsdq0q6rj1Y',
+  API_KEY: 'Your_API',
   PORT: 5000
 };
